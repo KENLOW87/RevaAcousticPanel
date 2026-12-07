@@ -23,7 +23,7 @@
   const allProductsTab = 'All Products';
   const dualLayerTab = 'Dual Layer Series';
   const dualLayerSeries = ['AMF Series', 'BMF Series'];
-  const seriesOrder = [allProductsTab, 'A Series', 'B Series', 'C Series', dualLayerTab];
+  const seriesOrder = [allProductsTab, 'A Series', 'B Series', dualLayerTab];
   const requestedSeries = new URLSearchParams(location.search).get('series')?.replace(/\s+Series$/i, '');
   const requestedTab = ['AMF', 'BMF', 'Dual Layer'].includes(requestedSeries) ? 'Dual-Layer' : requestedSeries;
   let activeSeries = seriesOrder.find((series) => seriesQuery(series) === requestedTab) || allProductsTab;
