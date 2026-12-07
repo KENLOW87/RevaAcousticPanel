@@ -44,11 +44,13 @@ router.post('/', (req, res) => {
   quotes.push(quote);
   saveQuotes(quotes);
 
-  // Answer the visitor first — our own store is the record of truth, and the CRM forward must
-  // never hold up the form or fail it. forwardQuoteToBubble swallows its own errors.
   res.status(201).json({ success: true, id: quote.id });
 
-  forwardQuoteToBubble(quote);
+  // Bubble CRM forwarding DISABLED 2026-12-07: REVA Acoustic website is no
+  // longer part of the sales pipeline. Leads from the two active Geometra sites
+  // (wallpanelmalaysia.com, wainscotingjohor.com) are now forwarded by their
+  // own enquiry.php → bubble-forward.php instead.
+  // forwardQuoteToBubble(quote);
 });
 
 module.exports = router;
