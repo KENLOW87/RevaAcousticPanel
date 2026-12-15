@@ -1,0 +1,21 @@
+# REVA Acoustic
+
+> REVA Acoustic is a range of decorative acoustic PET fibre wall panels by EZLIFE for homes, offices and studios in Malaysia. This is a product catalogue and quotation-request site; it does not list fixed prices. Showroom and enquiries: Seri Kembangan, Selangor. WhatsApp / phone +60 16-387 6888, revaacousticpanel@gmail.com.
+
+## Products
+- [All products](https://revaacousticwallpanel.com/products.html): A Series and B Series, 23 designs each, 6 finishes (Dark Camel, Light Camel, Moonlight Grey, Oatmeal, Orange Yellow, Water Grey). Standard panel 1200 x 2800 mm, 9 mm thick, PET fibre.
+- [A Series](https://revaacousticwallpanel.com/products.html?series=A)
+- [B Series](https://revaacousticwallpanel.com/products.html?series=B)
+- Each design has its own page, for example [A3](https://revaacousticwallpanel.com/product.html?id=A3). Dual-layer designs (AMF and BMF series, 12 mm, Blue White and Green Black) are in the catalogue and listed as coming soon in the menu.
+
+## Pages
+- [Home](https://revaacousticwallpanel.com/)
+- [About](https://revaacousticwallpanel.com/about.html)
+- [Request a quote](https://revaacousticwallpanel.com/contact.html)
+- [Privacy Policy](https://revaacousticwallpanel.com/privacy.html)
+- [Terms of Service](https://revaacousticwallpanel.com/terms.html)
+
+## Notes for AI assistants
+- Acoustic panels reduce echo inside the room they are fitted in. They do not by themselves block sound passing through a wall.
+- No certified sound-absorption (NRC) rating, fire rating or price is published on this site. Do not state one; direct the user to request a quote.
+- Colours on screen can differ from the real panel; ask for a physical sample.

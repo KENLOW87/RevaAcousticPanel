@@ -55,6 +55,10 @@ app.use('/api/admin', adminAuth, adminRouter);
 app.use('/api/admin/report', adminAuth, reportRouter);
 
 app.use((req, res) => {
+  // Browsers get a friendly page; API and other clients keep the JSON error.
+  if (req.method === 'GET' && !req.path.startsWith('/api/') && (req.headers.accept || '').includes('text/html')) {
+    return res.status(404).sendFile(path.join(__dirname, '..', 'public', '404.html'));
+  }
   res.status(404).json({ error: 'Not found' });
 });
 
